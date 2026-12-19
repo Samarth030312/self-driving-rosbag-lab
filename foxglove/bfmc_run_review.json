@@ -1,0 +1,70 @@
+{
+  "configById": {
+    "Image!cam": {
+      "cameraState": { "distance": 20, "perspective": false },
+      "imageMode": {},
+      "topic": "/camera/camera/color/image_raw",
+      "calibrationTopic": "/camera/camera/color/camera_info"
+    },
+    "RawMessages!behavior": {
+      "topicPath": "/planning/behavior_state"
+    },
+    "Plot!imu": {
+      "title": "IMU (micro-ROS, ~100 Hz target)",
+      "paths": [
+        { "value": "/microros/imu_raw.linear_acceleration.x", "enabled": true, "timestampMethod": "receiveTime" },
+        { "value": "/microros/imu_raw.linear_acceleration.y", "enabled": true, "timestampMethod": "receiveTime" },
+        { "value": "/microros/imu_raw.angular_velocity.z", "enabled": true, "timestampMethod": "receiveTime" }
+      ],
+      "showLegend": true, "xAxisVal": "timestamp"
+    },
+    "Plot!control": {
+      "title": "Control command (steering / throttle / brake)",
+      "paths": [
+        { "value": "/control/command.steering_angle", "enabled": true, "timestampMethod": "receiveTime" },
+        { "value": "/control/command.throttle", "enabled": true, "timestampMethod": "receiveTime" },
+        { "value": "/control/command.brake", "enabled": true, "timestampMethod": "receiveTime" }
+      ],
+      "showLegend": true, "xAxisVal": "timestamp"
+    },
+    "StateTransitions!life": {
+      "paths": [
+        { "value": "/trajectory_controller_node/transition_event.goal_state.label", "timestampMethod": "receiveTime" },
+        { "value": "/behavior_planner_node/transition_event.goal_state.label", "timestampMethod": "receiveTime" }
+      ],
+      "isSynced": true
+    },
+    "DiagnosticSummary!diag": {
+      "minLevel": 0, "topicToRender": "/diagnostics", "sortByLevel": true
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": { "speed": 1 },
+  "layout": {
+    "direction": "row",
+    "first": {
+      "direction": "column",
+      "first": "Image!cam",
+      "second": "RawMessages!behavior",
+      "splitPercentage": 62
+    },
+    "second": {
+      "direction": "column",
+      "first": "Plot!imu",
+      "second": {
+        "direction": "column",
+        "first": "Plot!control",
+        "second": {
+          "direction": "column",
+          "first": "StateTransitions!life",
+          "second": "DiagnosticSummary!diag",
+          "splitPercentage": 55
+        },
+        "splitPercentage": 45
+      },
+      "splitPercentage": 33
+    },
+    "splitPercentage": 45
+  }
+}

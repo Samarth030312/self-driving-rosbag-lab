@@ -1,0 +1,9 @@
+# never commit heavy recordings — they live on Google Drive, linked from the run pages
+*.mcap
+*.db3
+*.bag
+# scratch / local analysis artefacts
+__pycache__/
+*.pyc
+.venv/
+env/

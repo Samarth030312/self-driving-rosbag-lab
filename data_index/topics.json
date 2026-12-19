@@ -1,0 +1,555 @@
+{
+  "/microros/imu_raw": {
+    "type": "sensor_msgs/msg/Imu",
+    "bags": 55,
+    "total_msgs": 596983,
+    "active_bags": 53,
+    "max_hz": 87.878
+  },
+  "/tf_static": {
+    "type": "tf2_msgs/msg/TFMessage",
+    "bags": 53,
+    "total_msgs": 65,
+    "active_bags": 53,
+    "max_hz": 1.561
+  },
+  "/perception/image_preprocessed": {
+    "type": "sensor_msgs/msg/Image",
+    "bags": 50,
+    "total_msgs": 50008,
+    "active_bags": 46,
+    "max_hz": 23.871
+  },
+  "/tf": {
+    "type": "tf2_msgs/msg/TFMessage",
+    "bags": 50,
+    "total_msgs": 296472,
+    "active_bags": 45,
+    "max_hz": 99.471
+  },
+  "/control/command": {
+    "type": "bfmc_msgs/msg/ControlCommand",
+    "bags": 48,
+    "total_msgs": 144514,
+    "active_bags": 44,
+    "max_hz": 51.743
+  },
+  "/planning/local_path": {
+    "type": "std_msgs/msg/String",
+    "bags": 44,
+    "total_msgs": 56265,
+    "active_bags": 42,
+    "max_hz": 19.941
+  },
+  "/perception/free_space": {
+    "type": "bfmc_msgs/msg/FreeSpace",
+    "bags": 47,
+    "total_msgs": 57272,
+    "active_bags": 41,
+    "max_hz": 23.631
+  },
+  "/planning/trajectory": {
+    "type": "bfmc_msgs/msg/Trajectory",
+    "bags": 43,
+    "total_msgs": 54209,
+    "active_bags": 40,
+    "max_hz": 16.927
+  },
+  "/perception/objects": {
+    "type": "bfmc_msgs/msg/ObjectArray",
+    "bags": 43,
+    "total_msgs": 49125,
+    "active_bags": 40,
+    "max_hz": 20.658
+  },
+  "/perception/lane_geometry": {
+    "type": "bfmc_msgs/msg/LaneGeometry",
+    "bags": 45,
+    "total_msgs": 45133,
+    "active_bags": 40,
+    "max_hz": 23.799
+  },
+  "/planning/behavior_state": {
+    "type": "std_msgs/msg/String",
+    "bags": 31,
+    "total_msgs": 44730,
+    "active_bags": 28,
+    "max_hz": 20.906
+  },
+  "/planning/target_speed": {
+    "type": "std_msgs/msg/Float32",
+    "bags": 31,
+    "total_msgs": 44719,
+    "active_bags": 28,
+    "max_hz": 20.906
+  },
+  "/control/command_raw": {
+    "type": "bfmc_msgs/msg/ControlCommand",
+    "bags": 29,
+    "total_msgs": 114658,
+    "active_bags": 27,
+    "max_hz": 50.175
+  },
+  "/safety/emergency_stop": {
+    "type": "std_msgs/msg/Bool",
+    "bags": 27,
+    "total_msgs": 22017,
+    "active_bags": 26,
+    "max_hz": 12.878
+  },
+  "/vehicle/state": {
+    "type": "bfmc_msgs/msg/VehicleState",
+    "bags": 30,
+    "total_msgs": 117471,
+    "active_bags": 25,
+    "max_hz": 81.456
+  },
+  "/rosout": {
+    "type": "rcl_interfaces/msg/Log",
+    "bags": 19,
+    "total_msgs": 14592,
+    "active_bags": 19,
+    "max_hz": 114.155
+  },
+  "/camera/camera/color/image_raw": {
+    "type": "sensor_msgs/msg/Image",
+    "bags": 16,
+    "total_msgs": 48253,
+    "active_bags": 16,
+    "max_hz": 22.096
+  },
+  "/diagnostics": {
+    "type": "diagnostic_msgs/msg/DiagnosticArray",
+    "bags": 16,
+    "total_msgs": 1444,
+    "active_bags": 16,
+    "max_hz": 1.171
+  },
+  "/imu/data_filtered": {
+    "type": "sensor_msgs/msg/Imu",
+    "bags": 17,
+    "total_msgs": 122733,
+    "active_bags": 15,
+    "max_hz": 68.233
+  },
+  "/camera/camera/depth/metadata": {
+    "type": "realsense2_camera_msgs/msg/Metadata",
+    "bags": 15,
+    "total_msgs": 54269,
+    "active_bags": 15,
+    "max_hz": 23.788
+  },
+  "/camera/camera/depth/camera_info": {
+    "type": "sensor_msgs/msg/CameraInfo",
+    "bags": 15,
+    "total_msgs": 54260,
+    "active_bags": 15,
+    "max_hz": 23.749
+  },
+  "/camera/camera/color/camera_info": {
+    "type": "sensor_msgs/msg/CameraInfo",
+    "bags": 15,
+    "total_msgs": 53786,
+    "active_bags": 15,
+    "max_hz": 23.632
+  },
+  "/camera/camera/color/metadata": {
+    "type": "realsense2_camera_msgs/msg/Metadata",
+    "bags": 15,
+    "total_msgs": 53767,
+    "active_bags": 15,
+    "max_hz": 23.673
+  },
+  "/camera/camera/depth/image_rect_raw": {
+    "type": "sensor_msgs/msg/Image",
+    "bags": 15,
+    "total_msgs": 48384,
+    "active_bags": 15,
+    "max_hz": 21.339
+  },
+  "/fusion/yaw_bias_correction": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 17,
+    "total_msgs": 19162,
+    "active_bags": 15,
+    "max_hz": 20.007
+  },
+  "/camera/camera/extrinsics/depth_to_color": {
+    "type": "realsense2_camera_msgs/msg/Extrinsics",
+    "bags": 15,
+    "total_msgs": 15,
+    "active_bags": 15,
+    "max_hz": 0.39
+  },
+  "/vehicle/state_raw": {
+    "type": "bfmc_msgs/msg/VehicleState",
+    "bags": 14,
+    "total_msgs": 98973,
+    "active_bags": 13,
+    "max_hz": 62.617
+  },
+  "/ultrasonic/front": {
+    "type": "std_msgs/msg/Float32",
+    "bags": 13,
+    "total_msgs": 25529,
+    "active_bags": 13,
+    "max_hz": 15.382
+  },
+  "/parameter_events": {
+    "type": "rcl_interfaces/msg/ParameterEvent",
+    "bags": 19,
+    "total_msgs": 1179,
+    "active_bags": 13,
+    "max_hz": 0.7
+  },
+  "/ekf_localization_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 16,
+    "total_msgs": 40,
+    "active_bags": 10,
+    "max_hz": 0.033
+  },
+  "/drift_estimator_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 16,
+    "total_msgs": 40,
+    "active_bags": 10,
+    "max_hz": 0.033
+  },
+  "/trajectory_controller_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 16,
+    "total_msgs": 40,
+    "active_bags": 10,
+    "max_hz": 0.033
+  },
+  "/free_space_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 16,
+    "total_msgs": 38,
+    "active_bags": 10,
+    "max_hz": 0.033
+  },
+  "/lane_geometry_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 16,
+    "total_msgs": 32,
+    "active_bags": 10,
+    "max_hz": 0.033
+  },
+  "/behavior_planner_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 15,
+    "total_msgs": 36,
+    "active_bags": 9,
+    "max_hz": 0.033
+  },
+  "/vehicle_state_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 15,
+    "total_msgs": 36,
+    "active_bags": 9,
+    "max_hz": 0.033
+  },
+  "/tf2_publisher_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 15,
+    "total_msgs": 36,
+    "active_bags": 9,
+    "max_hz": 0.033
+  },
+  "/planning/path_confidence": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 3,
+    "total_msgs": 3243,
+    "active_bags": 3,
+    "max_hz": 19.941
+  },
+  "/fusion/imu_confidence": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 4,
+    "total_msgs": 6967,
+    "active_bags": 2,
+    "max_hz": 63.998
+  },
+  "/planning/debug/current_goal": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 6188,
+    "active_bags": 2,
+    "max_hz": 55.803
+  },
+  "/planning/debug/path_deviation": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 6127,
+    "active_bags": 2,
+    "max_hz": 65.949
+  },
+  "/control/debug/clamped_throttle": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 4273,
+    "active_bags": 2,
+    "max_hz": 40.194
+  },
+  "/control/debug/raw_throttle": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 4272,
+    "active_bags": 2,
+    "max_hz": 40.194
+  },
+  "/perception/tracked_objects": {
+    "type": "bfmc_msgs/msg/ObjectArray",
+    "bags": 2,
+    "total_msgs": 2186,
+    "active_bags": 2,
+    "max_hz": 20.035
+  },
+  "/planning/debug/next_maneuver": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 1701,
+    "active_bags": 2,
+    "max_hz": 15.609
+  },
+  "/planning/debug/current_state": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 1694,
+    "active_bags": 2,
+    "max_hz": 15.142
+  },
+  "/planning/competition_path": {
+    "type": "nav_msgs/msg/Path",
+    "bags": 2,
+    "total_msgs": 875,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/planning/localization_confidence": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 874,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/planning/current_speed_limit": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 873,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/planning/current_region": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 873,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/planning/current_behavior": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 871,
+    "active_bags": 2,
+    "max_hz": 7.762
+  },
+  "/planning/competition_markers": {
+    "type": "visualization_msgs/msg/MarkerArray",
+    "bags": 2,
+    "total_msgs": 871,
+    "active_bags": 2,
+    "max_hz": 7.805
+  },
+  "/planning/current_node": {
+    "type": "std_msgs/msg/Int32",
+    "bags": 2,
+    "total_msgs": 870,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/planning/mission_progress": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 869,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/planning/global_path": {
+    "type": "nav_msgs/msg/Path",
+    "bags": 2,
+    "total_msgs": 866,
+    "active_bags": 2,
+    "max_hz": 7.726
+  },
+  "/planning/mission_score_estimate": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 860,
+    "active_bags": 2,
+    "max_hz": 8.195
+  },
+  "/safety/emergency": {
+    "type": "std_msgs/msg/Bool",
+    "bags": 2,
+    "total_msgs": 434,
+    "active_bags": 2,
+    "max_hz": 4.293
+  },
+  "/system/vehicle_ready": {
+    "type": "std_msgs/msg/Bool",
+    "bags": 2,
+    "total_msgs": 178,
+    "active_bags": 2,
+    "max_hz": 1.585
+  },
+  "/system/system_state": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 178,
+    "active_bags": 2,
+    "max_hz": 1.585
+  },
+  "/system/runtime_health": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 90,
+    "active_bags": 2,
+    "max_hz": 0.802
+  },
+  "/planning/debug/current_node": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 78,
+    "active_bags": 2,
+    "max_hz": 0.702
+  },
+  "/perception/debug/track_count": {
+    "type": "std_msgs/msg/UInt32",
+    "bags": 2,
+    "total_msgs": 1557,
+    "active_bags": 1,
+    "max_hz": 14.185
+  },
+  "/perception/debug/tracker_latency_ms": {
+    "type": "std_msgs/msg/Float64",
+    "bags": 2,
+    "total_msgs": 1552,
+    "active_bags": 1,
+    "max_hz": 14.14
+  },
+  "/perception/debug/id_switch_count": {
+    "type": "std_msgs/msg/UInt32",
+    "bags": 2,
+    "total_msgs": 1552,
+    "active_bags": 1,
+    "max_hz": 14.14
+  },
+  "/perception/debug/active_tracks": {
+    "type": "std_msgs/msg/UInt16MultiArray",
+    "bags": 2,
+    "total_msgs": 1552,
+    "active_bags": 1,
+    "max_hz": 14.14
+  },
+  "/planning/debug/fsm_transition": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 4,
+    "active_bags": 1,
+    "max_hz": 0.036
+  },
+  "/imu_driver_node/transition_event": {
+    "type": "lifecycle_msgs/msg/TransitionEvent",
+    "bags": 1,
+    "total_msgs": 4,
+    "active_bags": 1,
+    "max_hz": 0.019
+  },
+  "/cmd_vel": {
+    "type": "geometry_msgs/msg/Twist",
+    "bags": 1,
+    "total_msgs": 3,
+    "active_bags": 1,
+    "max_hz": 0.021
+  },
+  "/control/debug/supervisor_state": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 1,
+    "active_bags": 1,
+    "max_hz": 0.009
+  },
+  "/safety/emergency_reason": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 1,
+    "active_bags": 1,
+    "max_hz": 0.009
+  },
+  "/events/write_split": {
+    "type": "rosbag2_interfaces/msg/WriteSplitEvent",
+    "bags": 19,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/localization/raw_position": {
+    "type": "geometry_msgs/msg/PointStamped",
+    "bags": 3,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/navigation/flags": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/v2x/semaphores": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/v2x/cars": {
+    "type": "std_msgs/msg/String",
+    "bags": 2,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/microros/ultrasonic_front": {
+    "type": "sensor_msgs/msg/Range",
+    "bags": 31,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/clicked_point": {
+    "type": "geometry_msgs/msg/PointStamped",
+    "bags": 2,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/move_base_simple/goal": {
+    "type": "geometry_msgs/msg/PoseStamped",
+    "bags": 2,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  },
+  "/initialpose": {
+    "type": "geometry_msgs/msg/PoseWithCovarianceStamped",
+    "bags": 2,
+    "total_msgs": 0,
+    "active_bags": 0,
+    "max_hz": 0.0
+  }
+}
