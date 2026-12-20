@@ -57,6 +57,17 @@ recordings (run07 = 381 s, run08 = 274 s) that are mostly the car sitting idle d
 short bursts of autonomy. When you benchmark, trim to the active window — otherwise averages are
 diluted by dead time. The per-run activity-timeline charts show this at a glance.
 
+## Finding 4 — The camera was fine; this rules out a whole class of causes
+
+A per-frame computer-vision pass over the seven on-track MCAP runs (600+ sampled frames each) found
+the image stream **healthy**: brightness ~107–109 (mid-exposed, not washed out or dark), **dark-frame
+fraction ≈0**, **zero frozen/duplicate frames**, and blur low everywhere (worst was run07 at ~5% —
+and run07 is the longest, lowest-coverage run, so some blur is expected). This matters because it
+**eliminates "bad vision" as the explanation** for the stalls and coverage gaps: the sensor and image
+path were delivering usable frames. The problem is downstream — in *moving and recording* the data on
+time, not in *capturing* it. When you debug, don't chase the camera; chase the transport and the
+recorder.
+
 ## The failure set is mostly subtle, not catastrophic
 
 Of the 24 earlier/failure-test bags, only **2 produced no planning output at all** (the lifecycle

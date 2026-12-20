@@ -29,6 +29,17 @@
 - **Coverage:** the thinnest core stream `/microros/imu_raw` was active for 86% of the 122 s recording.
 - **Synchronized stalls (data quality):** ~43-50 gaps land on 5 independent topics at the *same* instants (avg worst gap ~2151 ms). Independent nodes rarely fail together, so this points to the **recorder or the Jetson stalling (disk/CPU) during logging**, not per-node failures. Each hole still exceeds the 500 ms firmware deadman window, so if it reflects real command loss the car was forced to neutral at those moments.
 
+## Camera (per-frame computer-vision pass)
+
+- device: **cpu**, 798/2394 frames sampled, topic `/camera/camera/color/image_raw`
+- brightness mean **108.92** (dark-frame fraction 0.004)
+- focus (Laplacian var) mean **603.0** (blurry fraction 0.004)
+- motion mean **17.621**, frozen/duplicate frames **0**
+
+![camera metrics](../charts/prime/run11_ontrack_cam.png)
+
+![sample frames](../charts/prime/run11_ontrack_frames.png)
+
 ## Declared-but-silent topics
 
 These nodes were expected but published nothing — the clearest failure signal:

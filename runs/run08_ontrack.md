@@ -31,6 +31,17 @@
 - **IMU transport:** 59 Hz recorded vs the firmware's 100 Hz target — a large shortfall; the micro-ROS serial/recorder link could not carry full rate.
 - **Coverage:** the thinnest core stream `/perception/image_preprocessed` was active for 19% of the 274 s recording; the stack was mostly idle or died before the end.
 
+## Camera (per-frame computer-vision pass)
+
+- device: **cpu**, 602/4813 frames sampled, topic `/camera/camera/color/image_raw`
+- brightness mean **106.97** (dark-frame fraction 0.002)
+- focus (Laplacian var) mean **725.2** (blurry fraction 0.002)
+- motion mean **13.663**, frozen/duplicate frames **0**
+
+![camera metrics](../charts/prime/run08_ontrack_cam.png)
+
+![sample frames](../charts/prime/run08_ontrack_frames.png)
+
 ## Declared-but-silent topics
 
 These nodes were expected but published nothing — the clearest failure signal:

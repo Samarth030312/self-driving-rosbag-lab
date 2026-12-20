@@ -31,6 +31,17 @@
 - **Coverage:** the thinnest core stream `/perception/image_preprocessed` was active for 77% of the 127 s recording.
 - **Synchronized stalls (data quality):** ~27-27 gaps land on 5 independent topics at the *same* instants (avg worst gap ~1388 ms). Independent nodes rarely fail together, so this points to the **recorder or the Jetson stalling (disk/CPU) during logging**, not per-node failures. Each hole still exceeds the 500 ms firmware deadman window, so if it reflects real command loss the car was forced to neutral at those moments.
 
+## Camera (per-frame computer-vision pass)
+
+- device: **cpu**, 647/2585 frames sampled, topic `/camera/camera/color/image_raw`
+- brightness mean **109.74** (dark-frame fraction 0.0)
+- focus (Laplacian var) mean **475.8** (blurry fraction 0.002)
+- motion mean **18.239**, frozen/duplicate frames **0**
+
+![camera metrics](../charts/prime/run06_ontrack_cam.png)
+
+![sample frames](../charts/prime/run06_ontrack_frames.png)
+
 ## Declared-but-silent topics
 
 These nodes were expected but published nothing — the clearest failure signal:
